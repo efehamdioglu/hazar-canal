@@ -4,6 +4,7 @@ hazarcanal.com için hazırlanmış yeniden tasarım önerisi. Tüm metinler, g�
 
 Canlı önizleme: https://efehamdioglu.com/hazar-canal/
 
-- `site/` — yayınlanan statik site (HTML, CSS, JS, medya)
-- `build.py` — içeriği tutar ve sayfaları üretir: `python build.py`
-- `fetch_media.py` — medyayı `site/media/` klasörüne indirir
+- `content/` — sitenin içeriği (parfümler, metinler, ayarlar); `/admin` ekranından düzenlenir
+- `site/` — stil, betik ve medya; sayfalar yayın sırasında üretilir
+- `KULLANIM.md` — siteyi güncelleme kılavuzu
+- `build.py` — sayfaları içerikten üretir: `python build.py`

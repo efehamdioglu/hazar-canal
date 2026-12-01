@@ -4,3 +4,18 @@ __pycache__/
 _r1.py
 _r2.py
 _splice.py
+_migrate.py
+_compare.py
+_before/
+
+# build.py tarafından üretilir; yayın sırasında yeniden oluşturulur
+/site/*.html
+/site/en/
+/site/it/
+/site/fr/
+/site/es/
+/site/de/
+/site/ar/
+/site/ja/
+/site/admin/
+/site/media/_opt/

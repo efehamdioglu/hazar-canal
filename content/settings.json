@@ -1,0 +1,33 @@
+{
+  "site_url": "https://efehamdioglu.com/hazar-canal/",
+  "noindex": true,
+  "email": "hazarcanal@icloud.com",
+  "instagram": "https://www.instagram.com/hazarcanalperfumes/",
+  "tiktok": "https://www.tiktok.com/@hazarcanalparfum",
+  "tester_url": "https://www.shopier.com/Hazarcanal/44750828",
+  "audio": "/media/sahmaran.mp3",
+  "logo": "/media/img-1ab5b23b-500.png",
+  "sketch": "/media/img-7e40977f-1200.jpg",
+  "lineup": "/media/img-c4d28bc2-1400.jpg",
+  "hero": "atlas",
+  "films": [
+    {
+      "perfume": "sahmaran",
+      "video": "/media/film-cb121a7f.mp4",
+      "poster": "/media/poster-cb121a7f.jpg",
+      "portrait": false
+    },
+    {
+      "perfume": "barbaros",
+      "video": "/media/film-af0c4b3c.mp4",
+      "poster": "/media/poster-af0c4b3c.jpg",
+      "portrait": false
+    },
+    {
+      "perfume": "devil",
+      "video": "/media/film-b8ebb1c3.mp4",
+      "poster": "/media/poster-b8ebb1c3.jpg",
+      "portrait": true
+    }
+  ]
+}

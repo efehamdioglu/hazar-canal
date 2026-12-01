@@ -1,0 +1,1858 @@
+{
+  "tr": {
+    "ui": {
+      "skip": "İçeriğe geç",
+      "home_aria": "Hazar Canal ana sayfa",
+      "nav_aria": "Ana menü",
+      "menu": "Menü",
+      "language": "Dil",
+      "sound": "Ses",
+      "new_tab": "(yeni sekmede açılır)",
+      "unisex": "Unisex",
+      "kind_unisex": "{kind}, unisex",
+      "view": "İncele",
+      "explore_scent": "Kokuyu keşfet",
+      "prev": "Önceki",
+      "next": "Sonraki",
+      "other_perfumes": "Diğer parfümler"
+    },
+    "nav": {
+      "collection": "Koleksiyon",
+      "quiz": "Kişilik testi",
+      "tester": "Deneme seti",
+      "atelier": "Atölye",
+      "discover": "Keşfet",
+      "contact": "İletişim"
+    },
+    "buy": {
+      "iyzico": "iyzico ile satın al",
+      "shopier": "Shopier ile satın al",
+      "buy": "Satın al",
+      "etsy": "Etsy'den satın al"
+    },
+    "home": {
+      "title": "Hazar Canal Parfum",
+      "desc": "Hazar Canal: el yapımı şişeler, niş kalite esanslar. Atlas, Devil, Barbaros, Şahmaran ve Arora.",
+      "collection": "Koleksiyon",
+      "films": "Filmler",
+      "sketch_cap": "Eskiz defterinden",
+      "sketch_alt": "Şişe ve kapak tasarımlarının kurşun kalem eskizleriyle dolu bir defter"
+    },
+    "craft": {
+      "design_title": "El Yapımı Tasarım",
+      "design_text": "Her Hazar Canal şişesi ve mızrak kapağı, özgün tasarım sürecinin ardından el işçiliğiyle üretilir ve boyanır. Her parça küçük farklılıklar taşıyarak onu benzersiz kılar.",
+      "oils_title": "Doğal Yağlar",
+      "oils_text": "Formüllerimizde yüksek kaliteli doğal yağlar ve özenle seçilmiş aromatik hammaddeler kullanılır."
+    },
+    "claims": {
+      "c1": "Niş kalite esans",
+      "c2": "Uzun süre kalıcılık",
+      "c3": "Ultraniche design",
+      "c4": "Handmade design",
+      "c5": "Cruelty free",
+      "c6": "Vegan"
+    },
+    "invite": {
+      "title": "Hangi parfüm senin için?",
+      "text": "Kişilik testini cevaplayın, size uygun parfümü bulalım."
+    },
+    "tester": {
+      "title": "Deneme Seti",
+      "text": "Bu tester, deneme seti, imza kokunu bulman için tasarlandı. Koleksiyonun her karakterini deneyimle.",
+      "contents": "Devil 5ml, Şahmaran 5ml, Barbaros 5ml, Arora 5ml, Atlas 5ml",
+      "alt": "Beş Hazar Canal şişesi yan yana: Devil, Şahmaran, Atlas, Barbaros ve Arora"
+    },
+    "outro": {
+      "tag": "Parfüm Dünyasına Adım Atın",
+      "follow": "Bizi takip edin"
+    },
+    "foot": {
+      "base": "Niş kalite esans, el yapımı tasarım"
+    },
+    "fact": {
+      "kind": "Tür",
+      "gender": "Cinsiyet",
+      "character": "Koku karakteri",
+      "other": "Diğer yorumu"
+    },
+    "notes": {
+      "title": "Notaları",
+      "top": "Üst notalar",
+      "heart": "Kalp notaları",
+      "base": "Dip notaları",
+      "desc_label": "Notalar"
+    },
+    "misc": {
+      "ticks": "Uzun kalıcılık, niş kalite esans, güvenli ödeme."
+    },
+    "love": {
+      "title": "Bunu seversin eğer"
+    },
+    "aria": {
+      "story": "Hikâye",
+      "gallery": "Görseller"
+    },
+    "alt": {
+      "bottle": "{name} şişesi",
+      "sketches": "Tasarım eskizleri",
+      "world": "{name} görsel dünyası",
+      "film": "{name} filmi"
+    },
+    "quiz": {
+      "page_title": "Parfüm Kişilik Testi",
+      "desc": "12 soruluk kişilik testini cevaplayın, size en uygun Hazar Canal parfümünü bulalım.",
+      "count": "12 soru",
+      "title": "Hazar Canal Parfüm Kişilik Testi",
+      "intro": "Soruları içinden geldiği gibi cevapla… Sana en uygun kokuyu bulalım.",
+      "start": "Teste başla",
+      "next": "Devam",
+      "back": "Geri",
+      "show": "Sonucumu göster",
+      "q_sr": "Soru {n} / {total}:",
+      "result_cap": "Senin için en uygun parfüm",
+      "view": "Parfümü incele",
+      "again": "Tekrar dene",
+      "scores_aria": "Diğer kokularla uyumun",
+      "noscript": "Test için tarayıcınızda JavaScript açık olmalı.",
+      "questions": [
+        {
+          "question": "Parfümü en çok ne zaman kullanacaksın?",
+          "options": [
+            "Gündüz, günlük kullanım",
+            "Gece dışarı / bar / club",
+            "Özel günler"
+          ]
+        },
+        {
+          "question": "Kokun nasıl bir hava versin?",
+          "options": [
+            "Ferah & temiz",
+            "Seksi & iddialı",
+            "Gizemli & mistik",
+            "Güçlü & karizmatik",
+            "Modern & yaratıcı"
+          ]
+        },
+        {
+          "question": "Koku yoğunluğun nasıl olsun?",
+          "options": [
+            "Hafif",
+            "Dengeli",
+            "Güçlü"
+          ]
+        },
+        {
+          "question": "Hangi koku ailesine çekiliyorsun?",
+          "options": [
+            "Tatlı",
+            "Ferah – temiz",
+            "Odunsu – baharatlı",
+            "Çiçeksi",
+            "Modern – hafif tatlı"
+          ]
+        },
+        {
+          "question": "Stilini en çok hangisi anlatıyor?",
+          "options": [
+            "Streetwear / rahat ama havalı",
+            "Klasik & şık",
+            "Bohem / özgür ruh",
+            "Minimal & clean"
+          ]
+        },
+        {
+          "question": "Sosyal ortamlarda hangi karakterdesin?",
+          "options": [
+            "Eğlenceli & enerjik",
+            "Sakin ama dikkat çekici",
+            "Derin & anlamlı",
+            "Sıcak & samimi"
+          ]
+        },
+        {
+          "question": "En çok hangi iltifatı duymak istersin?",
+          "options": [
+            "“Çok temiz kokuyorsun.”",
+            "“Aşırı seksi kokuyorsun.”",
+            "“Kokun çok farklı, tam senin gibi.”",
+            "“Çok şık kokuyor.”"
+          ]
+        },
+        {
+          "question": "Hangi estetik vibe seni anlatıyor?",
+          "options": [
+            "Soft girl/boy",
+            "Night luxe",
+            "Scandi minimal",
+            "Goddess / mystical",
+            "Y2K modern"
+          ]
+        },
+        {
+          "question": "Günlük enerjin hangisi?",
+          "options": [
+            "Chill",
+            "Electric",
+            "Confident",
+            "Sweet & soft",
+            "Mysterious"
+          ]
+        },
+        {
+          "question": "Signature scent’in nasıl olmalı?",
+          "options": [
+            "Modern ama tanıdık",
+            "Tamamen özgün",
+            "Temiz & günlük",
+            "Ağır & etkileyici",
+            "Hafif tatlı & enerjik"
+          ]
+        },
+        {
+          "question": "Hayat mottosu?",
+          "options": [
+            "Less is more",
+            "If not now, when?",
+            "Main character energy",
+            "Go with the flow",
+            "Nothing is random"
+          ]
+        },
+        {
+          "question": "Bu yılki enerjin ne?",
+          "options": [
+            "Glow up ✨",
+            "Kendim olma zamanı",
+            "Quiet luxury",
+            "Macera & spontanlık",
+            "Enerji yükseltme"
+          ]
+        }
+      ]
+    }
+  },
+  "en": {
+    "ui": {
+      "skip": "Skip to content",
+      "home_aria": "Hazar Canal home",
+      "nav_aria": "Main menu",
+      "menu": "Menu",
+      "language": "Language",
+      "sound": "Sound",
+      "new_tab": "(opens in a new tab)",
+      "unisex": "Unisex",
+      "kind_unisex": "{kind}, unisex",
+      "view": "View",
+      "explore_scent": "Discover the scent",
+      "prev": "Previous",
+      "next": "Next",
+      "other_perfumes": "Other perfumes"
+    },
+    "nav": {
+      "collection": "Collection",
+      "quiz": "Personality quiz",
+      "tester": "Discovery set",
+      "atelier": "Atelier",
+      "discover": "Discover",
+      "contact": "Contact"
+    },
+    "buy": {
+      "iyzico": "Buy with iyzico",
+      "shopier": "Buy with Shopier",
+      "buy": "Buy",
+      "etsy": "Buy on Etsy"
+    },
+    "home": {
+      "title": "Hazar Canal Parfum",
+      "desc": "Hazar Canal: handmade bottles, niche-quality essences. Atlas, Devil, Barbaros, Şahmaran and Arora.",
+      "collection": "Collection",
+      "films": "Films",
+      "sketch_cap": "From the sketchbook",
+      "sketch_alt": "A sketchbook filled with pencil drawings of bottle and cap designs"
+    },
+    "craft": {
+      "design_title": "Handmade Design",
+      "design_text": "Every Hazar Canal bottle and its spear cap is crafted and painted by hand, following an original design process. Each piece carries small differences that make it one of a kind.",
+      "oils_title": "Natural Oils",
+      "oils_text": "Our formulas use high-quality natural oils and carefully selected aromatic raw materials."
+    },
+    "claims": {
+      "c1": "Niche-quality essence",
+      "c2": "Long-lasting wear",
+      "c3": "Ultraniche design",
+      "c4": "Handmade design",
+      "c5": "Cruelty free",
+      "c6": "Vegan"
+    },
+    "invite": {
+      "title": "Which perfume is yours?",
+      "text": "Take the personality quiz and we'll find the perfume that suits you."
+    },
+    "tester": {
+      "title": "Discovery Set",
+      "text": "This tester, a discovery set, is designed to help you find your signature scent. Experience every character in the collection.",
+      "contents": "Devil 5ml, Şahmaran 5ml, Barbaros 5ml, Arora 5ml, Atlas 5ml",
+      "alt": "Five Hazar Canal bottles side by side: Devil, Şahmaran, Atlas, Barbaros and Arora"
+    },
+    "outro": {
+      "tag": "Step Into the World of Perfume",
+      "follow": "Follow us"
+    },
+    "foot": {
+      "base": "Niche-quality essence, handmade design"
+    },
+    "fact": {
+      "kind": "Type",
+      "gender": "Gender",
+      "character": "Scent character",
+      "other": "Other interpretation"
+    },
+    "notes": {
+      "title": "Notes",
+      "top": "Top notes",
+      "heart": "Heart notes",
+      "base": "Base notes",
+      "desc_label": "Notes"
+    },
+    "misc": {
+      "ticks": "Long-lasting, niche-quality essence, secure payment."
+    },
+    "love": {
+      "title": "You'll love this if"
+    },
+    "aria": {
+      "story": "Story",
+      "gallery": "Gallery"
+    },
+    "alt": {
+      "bottle": "{name} bottle",
+      "sketches": "Design sketches",
+      "world": "The visual world of {name}",
+      "film": "{name} film"
+    },
+    "quiz": {
+      "page_title": "Perfume Personality Quiz",
+      "desc": "Take the 12-question personality quiz and we'll find the Hazar Canal perfume that suits you best.",
+      "count": "12 questions",
+      "title": "Hazar Canal Perfume Personality Quiz",
+      "intro": "Answer on instinct… We'll find the scent that suits you best.",
+      "start": "Start the quiz",
+      "next": "Continue",
+      "back": "Back",
+      "show": "Show my result",
+      "q_sr": "Question {n} of {total}:",
+      "result_cap": "Your perfect perfume",
+      "view": "View the perfume",
+      "again": "Try again",
+      "scores_aria": "Your match with the other scents",
+      "noscript": "JavaScript must be enabled in your browser to take the quiz.",
+      "questions": [
+        {
+          "question": "When will you wear your perfume most?",
+          "options": [
+            "Daytime, everyday wear",
+            "Nights out / bar / club",
+            "Special occasions"
+          ]
+        },
+        {
+          "question": "What mood should your scent give off?",
+          "options": [
+            "Fresh & clean",
+            "Sexy & bold",
+            "Mysterious & mystical",
+            "Powerful & charismatic",
+            "Modern & creative"
+          ]
+        },
+        {
+          "question": "How intense should your scent be?",
+          "options": [
+            "Light",
+            "Balanced",
+            "Strong"
+          ]
+        },
+        {
+          "question": "Which scent family draws you in?",
+          "options": [
+            "Sweet",
+            "Fresh – clean",
+            "Woody – spicy",
+            "Floral",
+            "Modern – lightly sweet"
+          ]
+        },
+        {
+          "question": "Which best describes your style?",
+          "options": [
+            "Streetwear / relaxed but cool",
+            "Classic & elegant",
+            "Bohemian / free spirit",
+            "Minimal & clean"
+          ]
+        },
+        {
+          "question": "Who are you in a social setting?",
+          "options": [
+            "Fun & energetic",
+            "Quiet but striking",
+            "Deep & meaningful",
+            "Warm & sincere"
+          ]
+        },
+        {
+          "question": "Which compliment would you most like to hear?",
+          "options": [
+            "“You smell so clean.”",
+            "“You smell incredibly sexy.”",
+            "“Your scent is so different, so you.”",
+            "“That smells so elegant.”"
+          ]
+        },
+        {
+          "question": "Which aesthetic vibe is you?",
+          "options": [
+            "Soft girl/boy",
+            "Night luxe",
+            "Scandi minimal",
+            "Goddess / mystical",
+            "Y2K modern"
+          ]
+        },
+        {
+          "question": "What's your everyday energy?",
+          "options": [
+            "Chill",
+            "Electric",
+            "Confident",
+            "Sweet & soft",
+            "Mysterious"
+          ]
+        },
+        {
+          "question": "What should your signature scent be like?",
+          "options": [
+            "Modern but familiar",
+            "Entirely original",
+            "Clean & everyday",
+            "Heavy & striking",
+            "Lightly sweet & energetic"
+          ]
+        },
+        {
+          "question": "Life motto?",
+          "options": [
+            "Less is more",
+            "If not now, when?",
+            "Main character energy",
+            "Go with the flow",
+            "Nothing is random"
+          ]
+        },
+        {
+          "question": "What's your energy this year?",
+          "options": [
+            "Glow up ✨",
+            "Time to be myself",
+            "Quiet luxury",
+            "Adventure & spontaneity",
+            "Raising my energy"
+          ]
+        }
+      ]
+    }
+  },
+  "it": {
+    "ui": {
+      "skip": "Vai al contenuto",
+      "home_aria": "Hazar Canal, pagina iniziale",
+      "nav_aria": "Menu principale",
+      "menu": "Menu",
+      "language": "Lingua",
+      "sound": "Audio",
+      "new_tab": "(si apre in una nuova scheda)",
+      "unisex": "Unisex",
+      "kind_unisex": "{kind}, unisex",
+      "view": "Scopri",
+      "explore_scent": "Scopri la fragranza",
+      "prev": "Precedente",
+      "next": "Successivo",
+      "other_perfumes": "Altri profumi"
+    },
+    "nav": {
+      "collection": "Collezione",
+      "quiz": "Test della personalità",
+      "tester": "Set di prova",
+      "atelier": "Atelier",
+      "discover": "Scopri",
+      "contact": "Contatti"
+    },
+    "buy": {
+      "iyzico": "Acquista con iyzico",
+      "shopier": "Acquista con Shopier",
+      "buy": "Acquista",
+      "etsy": "Acquista su Etsy"
+    },
+    "home": {
+      "title": "Hazar Canal Parfum",
+      "desc": "Hazar Canal: flaconi fatti a mano, essenze di profumeria di nicchia. Atlas, Devil, Barbaros, Şahmaran e Arora.",
+      "collection": "Collezione",
+      "films": "Film",
+      "sketch_cap": "Dal taccuino degli schizzi",
+      "sketch_alt": "Un taccuino pieno di schizzi a matita di flaconi e tappi"
+    },
+    "craft": {
+      "design_title": "Design fatto a mano",
+      "design_text": "Ogni flacone Hazar Canal, con il suo tappo a lancia, nasce da un progetto originale e viene realizzato e dipinto a mano. Ogni pezzo porta con sé piccole differenze che lo rendono unico.",
+      "oils_title": "Oli naturali",
+      "oils_text": "Nelle nostre formule usiamo oli naturali di alta qualità e materie prime aromatiche scelte con cura."
+    },
+    "claims": {
+      "c1": "Essenze di profumeria di nicchia",
+      "c2": "Lunga persistenza",
+      "c3": "Ultraniche design",
+      "c4": "Handmade design",
+      "c5": "Cruelty free",
+      "c6": "Vegan"
+    },
+    "invite": {
+      "title": "Qual è il profumo per te?",
+      "text": "Rispondi al test della personalità e troviamo il profumo che ti somiglia."
+    },
+    "tester": {
+      "title": "Set di prova",
+      "text": "Questo tester, il set di prova, è pensato per farti trovare la tua firma olfattiva. Vivi ogni carattere della collezione.",
+      "contents": "Devil 5 ml, Şahmaran 5 ml, Barbaros 5 ml, Arora 5 ml, Atlas 5 ml",
+      "alt": "Cinque flaconi Hazar Canal uno accanto all'altro: Devil, Şahmaran, Atlas, Barbaros e Arora"
+    },
+    "outro": {
+      "tag": "Entra nel mondo del profumo",
+      "follow": "Seguici"
+    },
+    "foot": {
+      "base": "Essenze di profumeria di nicchia, design fatto a mano"
+    },
+    "fact": {
+      "kind": "Tipo",
+      "gender": "Genere",
+      "character": "Carattere olfattivo",
+      "other": "L'altra interpretazione"
+    },
+    "notes": {
+      "title": "Le note",
+      "top": "Note di testa",
+      "heart": "Note di cuore",
+      "base": "Note di fondo",
+      "desc_label": "Note"
+    },
+    "misc": {
+      "ticks": "Lunga persistenza, essenze di profumeria di nicchia, pagamento sicuro."
+    },
+    "love": {
+      "title": "Fa per te se"
+    },
+    "aria": {
+      "story": "La storia",
+      "gallery": "Immagini"
+    },
+    "alt": {
+      "bottle": "Flacone di {name}",
+      "sketches": "Schizzi di design",
+      "world": "L'universo visivo di {name}",
+      "film": "Il film di {name}"
+    },
+    "quiz": {
+      "page_title": "Test della personalità olfattiva",
+      "desc": "Rispondi alle 12 domande del test della personalità e troviamo il profumo Hazar Canal più adatto a te.",
+      "count": "12 domande",
+      "title": "Test della personalità olfattiva Hazar Canal",
+      "intro": "Rispondi d'istinto… Troviamo la fragranza più adatta a te.",
+      "start": "Inizia il test",
+      "next": "Avanti",
+      "back": "Indietro",
+      "show": "Mostra il mio risultato",
+      "q_sr": "Domanda {n} di {total}:",
+      "result_cap": "Il profumo più adatto a te",
+      "view": "Scopri il profumo",
+      "again": "Riprova",
+      "scores_aria": "La tua affinità con le altre fragranze",
+      "noscript": "Per fare il test, JavaScript deve essere attivo nel tuo browser.",
+      "questions": [
+        {
+          "question": "Quando indosserai di più il profumo?",
+          "options": [
+            "Di giorno, tutti i giorni",
+            "Di sera fuori / bar / club",
+            "Occasioni speciali"
+          ]
+        },
+        {
+          "question": "Che aria deve darti il tuo profumo?",
+          "options": [
+            "Fresca & pulita",
+            "Sexy & audace",
+            "Misteriosa & mistica",
+            "Forte & carismatica",
+            "Moderna & creativa"
+          ]
+        },
+        {
+          "question": "Quanto dev'essere intenso?",
+          "options": [
+            "Leggero",
+            "Equilibrato",
+            "Potente"
+          ]
+        },
+        {
+          "question": "Quale famiglia olfattiva ti attira?",
+          "options": [
+            "Dolce",
+            "Fresca – pulita",
+            "Legnosa – speziata",
+            "Fiorita",
+            "Moderna – appena dolce"
+          ]
+        },
+        {
+          "question": "Cosa racconta meglio il tuo stile?",
+          "options": [
+            "Streetwear / comodo ma cool",
+            "Classico & chic",
+            "Boho / spirito libero",
+            "Minimal & clean"
+          ]
+        },
+        {
+          "question": "Che carattere hai in mezzo agli altri?",
+          "options": [
+            "Divertente & energico",
+            "Calmo ma magnetico",
+            "Profondo & intenso",
+            "Caloroso & sincero"
+          ]
+        },
+        {
+          "question": "Quale complimento vorresti sentirti dire?",
+          "options": [
+            "“Sai di pulito.”",
+            "“Hai un profumo sexy da morire.”",
+            "“Il tuo profumo è diverso, proprio come te.”",
+            "“Che profumo elegante.”"
+          ]
+        },
+        {
+          "question": "Quale vibe estetica ti racconta?",
+          "options": [
+            "Soft girl/boy",
+            "Night luxe",
+            "Scandi minimal",
+            "Goddess / mystical",
+            "Y2K modern"
+          ]
+        },
+        {
+          "question": "Qual è la tua energia di ogni giorno?",
+          "options": [
+            "Chill",
+            "Electric",
+            "Confident",
+            "Sweet & soft",
+            "Mysterious"
+          ]
+        },
+        {
+          "question": "Come dev'essere la tua signature scent?",
+          "options": [
+            "Moderna ma familiare",
+            "Del tutto originale",
+            "Pulita & quotidiana",
+            "Intensa & d'effetto",
+            "Appena dolce & energica"
+          ]
+        },
+        {
+          "question": "Il tuo motto?",
+          "options": [
+            "Less is more",
+            "If not now, when?",
+            "Main character energy",
+            "Go with the flow",
+            "Nothing is random"
+          ]
+        },
+        {
+          "question": "Qual è la tua energia quest'anno?",
+          "options": [
+            "Glow up ✨",
+            "È ora di essere me",
+            "Quiet luxury",
+            "Avventura & spontaneità",
+            "Alzare l'energia"
+          ]
+        }
+      ]
+    }
+  },
+  "fr": {
+    "ui": {
+      "skip": "Aller au contenu",
+      "home_aria": "Hazar Canal, accueil",
+      "nav_aria": "Menu principal",
+      "menu": "Menu",
+      "language": "Langue",
+      "sound": "Son",
+      "new_tab": "(s’ouvre dans un nouvel onglet)",
+      "unisex": "Mixte",
+      "kind_unisex": "{kind}, mixte",
+      "view": "Découvrir",
+      "explore_scent": "Explorer le parfum",
+      "prev": "Précédent",
+      "next": "Suivant",
+      "other_perfumes": "Autres parfums"
+    },
+    "nav": {
+      "collection": "Collection",
+      "quiz": "Test de personnalité",
+      "tester": "Coffret découverte",
+      "atelier": "Atelier",
+      "discover": "Découvrir",
+      "contact": "Contact"
+    },
+    "buy": {
+      "iyzico": "Acheter avec iyzico",
+      "shopier": "Acheter avec Shopier",
+      "buy": "Acheter",
+      "etsy": "Acheter sur Etsy"
+    },
+    "home": {
+      "title": "Hazar Canal Parfum",
+      "desc": "Hazar Canal : flacons faits main, essences de qualité niche. Atlas, Devil, Barbaros, Şahmaran et Arora.",
+      "collection": "Collection",
+      "films": "Films",
+      "sketch_cap": "Du carnet de croquis",
+      "sketch_alt": "Un carnet rempli de croquis au crayon de flacons et de bouchons"
+    },
+    "craft": {
+      "design_title": "Création faite main",
+      "design_text": "Chaque flacon Hazar Canal et son bouchon en forme de lance naissent d’un dessin original, puis sont façonnés et peints à la main. Chaque pièce porte de légères différences qui la rendent unique.",
+      "oils_title": "Huiles naturelles",
+      "oils_text": "Nos formules réunissent des huiles naturelles de haute qualité et des matières premières aromatiques choisies avec soin."
+    },
+    "claims": {
+      "c1": "Essence de qualité niche",
+      "c2": "Longue tenue",
+      "c3": "Ultraniche design",
+      "c4": "Handmade design",
+      "c5": "Cruelty free",
+      "c6": "Vegan"
+    },
+    "invite": {
+      "title": "Quel parfum est fait pour vous ?",
+      "text": "Répondez au test de personnalité, nous trouverons le parfum qui vous ressemble."
+    },
+    "tester": {
+      "title": "Coffret découverte",
+      "text": "Ce coffret d’échantillons a été conçu pour vous aider à trouver votre signature. Explorez chaque caractère de la collection.",
+      "contents": "Devil 5 ml, Şahmaran 5 ml, Barbaros 5 ml, Arora 5 ml, Atlas 5 ml",
+      "alt": "Cinq flacons Hazar Canal côte à côte : Devil, Şahmaran, Atlas, Barbaros et Arora"
+    },
+    "outro": {
+      "tag": "Entrez dans l’univers du parfum",
+      "follow": "Suivez-nous"
+    },
+    "foot": {
+      "base": "Essence de qualité niche, création faite main"
+    },
+    "fact": {
+      "kind": "Type",
+      "gender": "Genre",
+      "character": "Caractère olfactif",
+      "other": "L’autre interprétation"
+    },
+    "notes": {
+      "title": "Ses notes",
+      "top": "Notes de tête",
+      "heart": "Notes de cœur",
+      "base": "Notes de fond",
+      "desc_label": "Notes"
+    },
+    "misc": {
+      "ticks": "Longue tenue, essence de qualité niche, paiement sécurisé."
+    },
+    "love": {
+      "title": "Vous l’aimerez si"
+    },
+    "aria": {
+      "story": "Histoire",
+      "gallery": "Images"
+    },
+    "alt": {
+      "bottle": "Flacon {name}",
+      "sketches": "Croquis de création",
+      "world": "L’univers visuel de {name}",
+      "film": "Film {name}"
+    },
+    "quiz": {
+      "page_title": "Test de personnalité olfactive",
+      "desc": "Réponds aux 12 questions du test de personnalité et trouve le parfum Hazar Canal qui te ressemble.",
+      "count": "12 questions",
+      "title": "Le test de personnalité olfactive Hazar Canal",
+      "intro": "Réponds comme ça te vient… Nous trouverons le parfum qui te ressemble.",
+      "start": "Commencer le test",
+      "next": "Continuer",
+      "back": "Retour",
+      "show": "Voir mon résultat",
+      "q_sr": "Question {n} sur {total} :",
+      "result_cap": "Le parfum qui te correspond le mieux",
+      "view": "Découvrir le parfum",
+      "again": "Recommencer",
+      "scores_aria": "Ton affinité avec les autres parfums",
+      "noscript": "JavaScript doit être activé dans le navigateur pour faire le test.",
+      "questions": [
+        {
+          "question": "Quand porteras-tu le plus ton parfum ?",
+          "options": [
+            "Le jour, au quotidien",
+            "La nuit, en sortie / bar / club",
+            "Les grandes occasions"
+          ]
+        },
+        {
+          "question": "Quelle allure ton parfum doit-il te donner ?",
+          "options": [
+            "Frais & net",
+            "Sexy & affirmé",
+            "Mystérieux & mystique",
+            "Puissant & charismatique",
+            "Moderne & créatif"
+          ]
+        },
+        {
+          "question": "Quelle intensité pour ton parfum ?",
+          "options": [
+            "Légère",
+            "Équilibrée",
+            "Puissante"
+          ]
+        },
+        {
+          "question": "Quelle famille olfactive t’attire ?",
+          "options": [
+            "Gourmande",
+            "Fraîche – propre",
+            "Boisée – épicée",
+            "Florale",
+            "Moderne – légèrement sucrée"
+          ]
+        },
+        {
+          "question": "Qu’est-ce qui décrit le mieux ton style ?",
+          "options": [
+            "Streetwear / décontracté mais stylé",
+            "Classique & chic",
+            "Bohème / esprit libre",
+            "Minimal & clean"
+          ]
+        },
+        {
+          "question": "En société, quel est ton tempérament ?",
+          "options": [
+            "Joyeux & énergique",
+            "Calme mais magnétique",
+            "Profond & réfléchi",
+            "Chaleureux & sincère"
+          ]
+        },
+        {
+          "question": "Quel compliment rêves-tu d’entendre ?",
+          "options": [
+            "« Tu sens tellement le propre. »",
+            "« Ton parfum est terriblement sexy. »",
+            "« Ton parfum est unique, il te ressemble. »",
+            "« Quel parfum élégant. »"
+          ]
+        },
+        {
+          "question": "Quelle esthétique te ressemble ?",
+          "options": [
+            "Soft girl/boy",
+            "Night luxe",
+            "Scandi minimal",
+            "Goddess / mystical",
+            "Y2K modern"
+          ]
+        },
+        {
+          "question": "Ton énergie au quotidien ?",
+          "options": [
+            "Chill",
+            "Electric",
+            "Confident",
+            "Sweet & soft",
+            "Mysterious"
+          ]
+        },
+        {
+          "question": "À quoi doit ressembler ta signature olfactive ?",
+          "options": [
+            "Moderne mais familière",
+            "Totalement singulière",
+            "Propre & quotidienne",
+            "Capiteuse & marquante",
+            "Légèrement sucrée & énergique"
+          ]
+        },
+        {
+          "question": "Ta devise ?",
+          "options": [
+            "Less is more",
+            "If not now, when?",
+            "Main character energy",
+            "Go with the flow",
+            "Nothing is random"
+          ]
+        },
+        {
+          "question": "Quelle est ton énergie cette année ?",
+          "options": [
+            "Glow up ✨",
+            "Le moment d’être moi",
+            "Quiet luxury",
+            "Aventure & spontanéité",
+            "Monter en énergie"
+          ]
+        }
+      ]
+    }
+  },
+  "es": {
+    "ui": {
+      "skip": "Saltar al contenido",
+      "home_aria": "Hazar Canal, página de inicio",
+      "nav_aria": "Menú principal",
+      "menu": "Menú",
+      "language": "Idioma",
+      "sound": "Sonido",
+      "new_tab": "(se abre en una pestaña nueva)",
+      "unisex": "Unisex",
+      "kind_unisex": "{kind}, unisex",
+      "view": "Ver",
+      "explore_scent": "Descubre el aroma",
+      "prev": "Anterior",
+      "next": "Siguiente",
+      "other_perfumes": "Otros perfumes"
+    },
+    "nav": {
+      "collection": "Colección",
+      "quiz": "Test de personalidad",
+      "tester": "Set de muestras",
+      "atelier": "Taller",
+      "discover": "Descubre",
+      "contact": "Contacto"
+    },
+    "buy": {
+      "iyzico": "Comprar con iyzico",
+      "shopier": "Comprar con Shopier",
+      "buy": "Comprar",
+      "etsy": "Comprar en Etsy"
+    },
+    "home": {
+      "title": "Hazar Canal Parfum",
+      "desc": "Hazar Canal: frascos hechos a mano, esencias de calidad nicho. Atlas, Devil, Barbaros, Şahmaran y Arora.",
+      "collection": "Colección",
+      "films": "Películas",
+      "sketch_cap": "Del cuaderno de bocetos",
+      "sketch_alt": "Un cuaderno lleno de bocetos a lápiz de diseños de frascos y tapones"
+    },
+    "craft": {
+      "design_title": "Diseño hecho a mano",
+      "design_text": "Cada frasco de Hazar Canal y su tapón en forma de lanza se elaboran y se pintan a mano tras un proceso de diseño original. Cada pieza guarda pequeñas diferencias que la hacen única.",
+      "oils_title": "Aceites naturales",
+      "oils_text": "En nuestras fórmulas usamos aceites naturales de alta calidad y materias primas aromáticas elegidas con esmero."
+    },
+    "claims": {
+      "c1": "Esencia de calidad nicho",
+      "c2": "Larga duración",
+      "c3": "Ultraniche design",
+      "c4": "Handmade design",
+      "c5": "Cruelty free",
+      "c6": "Vegan"
+    },
+    "invite": {
+      "title": "¿Qué perfume es para ti?",
+      "text": "Responde el test de personalidad y encontraremos el perfume que va contigo."
+    },
+    "tester": {
+      "title": "Set de muestras",
+      "text": "Este set de muestras está pensado para que encuentres tu aroma insignia. Vive cada carácter de la colección.",
+      "contents": "Devil 5 ml, Şahmaran 5 ml, Barbaros 5 ml, Arora 5 ml, Atlas 5 ml",
+      "alt": "Cinco frascos de Hazar Canal uno junto al otro: Devil, Şahmaran, Atlas, Barbaros y Arora"
+    },
+    "outro": {
+      "tag": "Entra en el mundo del perfume",
+      "follow": "Síguenos"
+    },
+    "foot": {
+      "base": "Esencia de calidad nicho, diseño hecho a mano"
+    },
+    "fact": {
+      "kind": "Tipo",
+      "gender": "Género",
+      "character": "Carácter olfativo",
+      "other": "Su otra versión"
+    },
+    "notes": {
+      "title": "Notas",
+      "top": "Notas de salida",
+      "heart": "Notas de corazón",
+      "base": "Notas de fondo",
+      "desc_label": "Notas"
+    },
+    "misc": {
+      "ticks": "Larga duración, esencia de calidad nicho, pago seguro."
+    },
+    "love": {
+      "title": "Te va a gustar si"
+    },
+    "aria": {
+      "story": "Historia",
+      "gallery": "Imágenes"
+    },
+    "alt": {
+      "bottle": "Frasco de {name}",
+      "sketches": "Bocetos de diseño",
+      "world": "El universo visual de {name}",
+      "film": "Película de {name}"
+    },
+    "quiz": {
+      "page_title": "Test de personalidad olfativa",
+      "desc": "Responde el test de personalidad de 12 preguntas y encontraremos el perfume de Hazar Canal que mejor va contigo.",
+      "count": "12 preguntas",
+      "title": "Test de personalidad olfativa Hazar Canal",
+      "intro": "Responde lo que te nazca… Encontraremos el aroma que mejor va contigo.",
+      "start": "Empezar el test",
+      "next": "Continuar",
+      "back": "Atrás",
+      "show": "Ver mi resultado",
+      "q_sr": "Pregunta {n} de {total}:",
+      "result_cap": "El perfume ideal para ti",
+      "view": "Ver el perfume",
+      "again": "Repetir el test",
+      "scores_aria": "Tu afinidad con los demás aromas",
+      "noscript": "Para hacer el test, JavaScript debe estar activado en tu navegador.",
+      "questions": [
+        {
+          "question": "¿Cuándo vas a usar más el perfume?",
+          "options": [
+            "De día, uso diario",
+            "De noche / bar / club",
+            "Ocasiones especiales"
+          ]
+        },
+        {
+          "question": "¿Qué aire quieres que dé tu aroma?",
+          "options": [
+            "Fresco & limpio",
+            "Sexy & atrevido",
+            "Misterioso & místico",
+            "Potente & carismático",
+            "Moderno & creativo"
+          ]
+        },
+        {
+          "question": "¿Qué intensidad prefieres?",
+          "options": [
+            "Ligera",
+            "Equilibrada",
+            "Potente"
+          ]
+        },
+        {
+          "question": "¿Qué familia olfativa te atrae?",
+          "options": [
+            "Dulce",
+            "Fresca – limpia",
+            "Amaderada – especiada",
+            "Floral",
+            "Moderna – ligeramente dulce"
+          ]
+        },
+        {
+          "question": "¿Qué describe mejor tu estilo?",
+          "options": [
+            "Streetwear / relajado pero con onda",
+            "Clásico & elegante",
+            "Bohemio / espíritu libre",
+            "Minimal & clean"
+          ]
+        },
+        {
+          "question": "¿Cómo eres en los ambientes sociales?",
+          "options": [
+            "Divertido & enérgico",
+            "Tranquilo pero magnético",
+            "Profundo & reflexivo",
+            "Cálido & cercano"
+          ]
+        },
+        {
+          "question": "¿Qué cumplido te gustaría oír más?",
+          "options": [
+            "“Hueles muy limpio.”",
+            "“Hueles demasiado sexy.”",
+            "“Tu aroma es distinto, igual que tú.”",
+            "“Huele muy elegante.”"
+          ]
+        },
+        {
+          "question": "¿Qué vibe estético te define?",
+          "options": [
+            "Soft girl/boy",
+            "Night luxe",
+            "Scandi minimal",
+            "Goddess / mystical",
+            "Y2K modern"
+          ]
+        },
+        {
+          "question": "¿Cuál es tu energía del día a día?",
+          "options": [
+            "Chill",
+            "Electric",
+            "Confident",
+            "Sweet & soft",
+            "Mysterious"
+          ]
+        },
+        {
+          "question": "¿Cómo debe ser tu signature scent?",
+          "options": [
+            "Moderno pero familiar",
+            "Totalmente original",
+            "Limpio & de diario",
+            "Intenso & impactante",
+            "Ligeramente dulce & enérgico"
+          ]
+        },
+        {
+          "question": "¿Tu lema de vida?",
+          "options": [
+            "Less is more",
+            "If not now, when?",
+            "Main character energy",
+            "Go with the flow",
+            "Nothing is random"
+          ]
+        },
+        {
+          "question": "¿Cuál es tu energía de este año?",
+          "options": [
+            "Glow up ✨",
+            "Hora de ser yo",
+            "Quiet luxury",
+            "Aventura & espontaneidad",
+            "Subir la energía"
+          ]
+        }
+      ]
+    }
+  },
+  "de": {
+    "ui": {
+      "skip": "Zum Inhalt springen",
+      "home_aria": "Hazar Canal Startseite",
+      "nav_aria": "Hauptmenü",
+      "menu": "Menü",
+      "language": "Sprache",
+      "sound": "Ton",
+      "new_tab": "(öffnet in neuem Tab)",
+      "unisex": "Unisex",
+      "kind_unisex": "{kind}, unisex",
+      "view": "Ansehen",
+      "explore_scent": "Duft entdecken",
+      "prev": "Zurück",
+      "next": "Weiter",
+      "other_perfumes": "Weitere Parfums"
+    },
+    "nav": {
+      "collection": "Kollektion",
+      "quiz": "Persönlichkeitstest",
+      "tester": "Probenset",
+      "atelier": "Atelier",
+      "discover": "Entdecken",
+      "contact": "Kontakt"
+    },
+    "buy": {
+      "iyzico": "Mit iyzico kaufen",
+      "shopier": "Mit Shopier kaufen",
+      "buy": "Kaufen",
+      "etsy": "Bei Etsy kaufen"
+    },
+    "home": {
+      "title": "Hazar Canal Parfum",
+      "desc": "Hazar Canal: handgefertigte Flakons, Essenzen in Nischenqualität. Atlas, Devil, Barbaros, Şahmaran und Arora.",
+      "collection": "Kollektion",
+      "films": "Filme",
+      "sketch_cap": "Aus dem Skizzenbuch",
+      "sketch_alt": "Ein Skizzenbuch voller Bleistiftskizzen von Flakon- und Kappenentwürfen"
+    },
+    "craft": {
+      "design_title": "Handgefertigtes Design",
+      "design_text": "Jeder Hazar Canal Flakon und seine Speerkappe entstehen nach einem eigenständigen Designprozess in Handarbeit und werden von Hand bemalt. Kleine Abweichungen machen jedes Stück zum Unikat.",
+      "oils_title": "Natürliche Öle",
+      "oils_text": "In unseren Formeln stecken hochwertige natürliche Öle und sorgfältig ausgewählte aromatische Rohstoffe."
+    },
+    "claims": {
+      "c1": "Essenzen in Nischenqualität",
+      "c2": "Lange Haltbarkeit",
+      "c3": "Ultraniche design",
+      "c4": "Handmade design",
+      "c5": "Cruelty free",
+      "c6": "Vegan"
+    },
+    "invite": {
+      "title": "Welches Parfum passt zu dir?",
+      "text": "Mach den Persönlichkeitstest und wir finden dein Parfum."
+    },
+    "tester": {
+      "title": "Probenset",
+      "text": "Dieses Probenset ist dafür gemacht, dass du deinen Signaturduft findest. Erlebe jeden Charakter der Kollektion.",
+      "contents": "Devil 5 ml, Şahmaran 5 ml, Barbaros 5 ml, Arora 5 ml, Atlas 5 ml",
+      "alt": "Fünf Hazar Canal Flakons nebeneinander: Devil, Şahmaran, Atlas, Barbaros und Arora"
+    },
+    "outro": {
+      "tag": "Tritt ein in die Welt des Parfums",
+      "follow": "Folge uns"
+    },
+    "foot": {
+      "base": "Essenzen in Nischenqualität, handgefertigtes Design"
+    },
+    "fact": {
+      "kind": "Typ",
+      "gender": "Geschlecht",
+      "character": "Duftcharakter",
+      "other": "Die andere Interpretation"
+    },
+    "notes": {
+      "title": "Duftnoten",
+      "top": "Kopfnoten",
+      "heart": "Herznoten",
+      "base": "Basisnoten",
+      "desc_label": "Noten"
+    },
+    "misc": {
+      "ticks": "Lange Haltbarkeit, Essenzen in Nischenqualität, sichere Zahlung."
+    },
+    "love": {
+      "title": "Das ist deins, wenn"
+    },
+    "aria": {
+      "story": "Geschichte",
+      "gallery": "Bilder"
+    },
+    "alt": {
+      "bottle": "Flakon von {name}",
+      "sketches": "Designskizzen",
+      "world": "Bildwelt von {name}",
+      "film": "Film zu {name}"
+    },
+    "quiz": {
+      "page_title": "Parfum-Persönlichkeitstest",
+      "desc": "Beantworte die 12 Fragen des Persönlichkeitstests und wir finden das Hazar Canal Parfum, das am besten zu dir passt.",
+      "count": "12 Fragen",
+      "title": "Hazar Canal Parfum-Persönlichkeitstest",
+      "intro": "Antworte aus dem Bauch heraus… Wir finden den Duft, der zu dir passt.",
+      "start": "Test starten",
+      "next": "Weiter",
+      "back": "Zurück",
+      "show": "Ergebnis zeigen",
+      "q_sr": "Frage {n} von {total}:",
+      "result_cap": "Das Parfum, das am besten zu dir passt",
+      "view": "Parfum ansehen",
+      "again": "Noch einmal",
+      "scores_aria": "Deine Übereinstimmung mit den anderen Düften",
+      "noscript": "Für den Test muss JavaScript in deinem Browser aktiviert sein.",
+      "questions": [
+        {
+          "question": "Wann wirst du das Parfum am häufigsten tragen?",
+          "options": [
+            "Tagsüber, im Alltag",
+            "Nachts unterwegs / Bar / Club",
+            "Besondere Anlässe"
+          ]
+        },
+        {
+          "question": "Welche Ausstrahlung soll dein Duft haben?",
+          "options": [
+            "Frisch & sauber",
+            "Sexy & selbstbewusst",
+            "Geheimnisvoll & mystisch",
+            "Stark & charismatisch",
+            "Modern & kreativ"
+          ]
+        },
+        {
+          "question": "Wie intensiv soll dein Duft sein?",
+          "options": [
+            "Leicht",
+            "Ausgewogen",
+            "Stark"
+          ]
+        },
+        {
+          "question": "Welche Duftfamilie zieht dich an?",
+          "options": [
+            "Süß",
+            "Frisch – sauber",
+            "Holzig – würzig",
+            "Blumig",
+            "Modern – leicht süß"
+          ]
+        },
+        {
+          "question": "Was beschreibt deinen Stil am besten?",
+          "options": [
+            "Streetwear / lässig, aber cool",
+            "Klassisch & elegant",
+            "Boho / freier Geist",
+            "Minimal & clean"
+          ]
+        },
+        {
+          "question": "Wie bist du unter Menschen?",
+          "options": [
+            "Lustig & energiegeladen",
+            "Ruhig, aber auffallend",
+            "Tief & bedeutungsvoll",
+            "Warm & herzlich"
+          ]
+        },
+        {
+          "question": "Welches Kompliment möchtest du am liebsten hören?",
+          "options": [
+            "„Du riechst so sauber.“",
+            "„Du riechst unglaublich sexy.“",
+            "„Dein Duft ist so anders, genau wie du.“",
+            "„Das riecht sehr elegant.“"
+          ]
+        },
+        {
+          "question": "Welcher ästhetische Vibe beschreibt dich?",
+          "options": [
+            "Soft girl/boy",
+            "Night luxe",
+            "Scandi minimal",
+            "Goddess / mystical",
+            "Y2K modern"
+          ]
+        },
+        {
+          "question": "Welche Energie hast du im Alltag?",
+          "options": [
+            "Chill",
+            "Electric",
+            "Confident",
+            "Sweet & soft",
+            "Mysterious"
+          ]
+        },
+        {
+          "question": "Wie soll dein Signature Scent sein?",
+          "options": [
+            "Modern, aber vertraut",
+            "Völlig eigenständig",
+            "Sauber & alltagstauglich",
+            "Schwer & eindrucksvoll",
+            "Leicht süß & energiegeladen"
+          ]
+        },
+        {
+          "question": "Dein Lebensmotto?",
+          "options": [
+            "Less is more",
+            "If not now, when?",
+            "Main character energy",
+            "Go with the flow",
+            "Nothing is random"
+          ]
+        },
+        {
+          "question": "Was ist deine Energie in diesem Jahr?",
+          "options": [
+            "Glow up ✨",
+            "Zeit, ich selbst zu sein",
+            "Quiet luxury",
+            "Abenteuer & Spontaneität",
+            "Energie hochfahren"
+          ]
+        }
+      ]
+    }
+  },
+  "ar": {
+    "ui": {
+      "skip": "انتقل إلى المحتوى",
+      "home_aria": "الصفحة الرئيسية لـ Hazar Canal",
+      "nav_aria": "القائمة الرئيسية",
+      "menu": "القائمة",
+      "language": "اللغة",
+      "sound": "الصوت",
+      "new_tab": "(يفتح في علامة تبويب جديدة)",
+      "unisex": "للجنسين",
+      "kind_unisex": "{kind}، للجنسين",
+      "view": "اكتشف",
+      "explore_scent": "اكتشف العطر",
+      "prev": "السابق",
+      "next": "التالي",
+      "other_perfumes": "عطور أخرى"
+    },
+    "nav": {
+      "collection": "المجموعة",
+      "quiz": "اختبار الشخصية",
+      "tester": "مجموعة التجربة",
+      "atelier": "الأتيليه",
+      "discover": "اكتشف",
+      "contact": "تواصل معنا"
+    },
+    "buy": {
+      "iyzico": "اشترِ عبر iyzico",
+      "shopier": "اشترِ عبر Shopier",
+      "buy": "اشترِ الآن",
+      "etsy": "اشترِ من Etsy"
+    },
+    "home": {
+      "title": "Hazar Canal Parfum",
+      "desc": "Hazar Canal: قوارير مصنوعة يدوياً وخلاصات عطرية بجودة النيش. Atlas، Devil، Barbaros، Şahmaran و Arora.",
+      "collection": "المجموعة",
+      "films": "الأفلام",
+      "sketch_cap": "من دفتر الرسوم",
+      "sketch_alt": "دفتر مليء برسوم بالقلم الرصاص لتصاميم القوارير والأغطية"
+    },
+    "craft": {
+      "design_title": "تصميم مصنوع يدوياً",
+      "design_text": "كل قارورة من Hazar Canal وغطاؤها الرمحي يُصنعان ويُلوَّنان يدوياً بعد مسار تصميم أصيل. تحمل كل قطعة فروقاً دقيقة تجعلها فريدة لا تتكرر.",
+      "oils_title": "زيوت طبيعية",
+      "oils_text": "نستخدم في تركيباتنا زيوتاً طبيعية عالية الجودة ومواد عطرية أولية منتقاة بعناية."
+    },
+    "claims": {
+      "c1": "خلاصة عطرية بجودة النيش",
+      "c2": "ثبات يدوم طويلاً",
+      "c3": "Ultraniche design",
+      "c4": "Handmade design",
+      "c5": "Cruelty free",
+      "c6": "Vegan"
+    },
+    "invite": {
+      "title": "أيّ عطر خُلق لك؟",
+      "text": "أجب عن اختبار الشخصية، ودعنا نجد العطر الذي يليق بك."
+    },
+    "tester": {
+      "title": "مجموعة التجربة",
+      "text": "صُمّمت مجموعة التجربة هذه لتجد عطرك الذي يحمل توقيعك. عِش كل شخصية من شخصيات المجموعة.",
+      "contents": "Devil 5ml، Şahmaran 5ml، Barbaros 5ml، Arora 5ml، Atlas 5ml",
+      "alt": "خمس قوارير من Hazar Canal جنباً إلى جنب: Devil، Şahmaran، Atlas، Barbaros و Arora"
+    },
+    "outro": {
+      "tag": "ادخل عالم العطور",
+      "follow": "تابعونا"
+    },
+    "foot": {
+      "base": "خلاصة عطرية بجودة النيش، تصميم مصنوع يدوياً"
+    },
+    "fact": {
+      "kind": "النوع",
+      "gender": "الجنس",
+      "character": "طابع العطر",
+      "other": "الإصدار الآخر"
+    },
+    "notes": {
+      "title": "النفحات العطرية",
+      "top": "النفحات العليا",
+      "heart": "نفحات القلب",
+      "base": "نفحات القاعدة",
+      "desc_label": "النفحات"
+    },
+    "misc": {
+      "ticks": "ثبات طويل، خلاصة عطرية بجودة النيش، دفع آمن."
+    },
+    "love": {
+      "title": "سيعجبك هذا العطر"
+    },
+    "aria": {
+      "story": "الحكاية",
+      "gallery": "الصور"
+    },
+    "alt": {
+      "bottle": "قارورة {name}",
+      "sketches": "رسوم التصميم",
+      "world": "العالم البصري لـ {name}",
+      "film": "فيلم {name}"
+    },
+    "quiz": {
+      "page_title": "اختبار شخصية العطر",
+      "desc": "أجب عن اختبار الشخصية المؤلف من 12 سؤالاً، ودعنا نجد عطر Hazar Canal الأنسب لك.",
+      "count": "12 سؤالاً",
+      "title": "اختبار شخصية العطر من Hazar Canal",
+      "intro": "أجب كما يمليه عليك إحساسك… ودعنا نجد العطر الأنسب لك.",
+      "start": "ابدأ الاختبار",
+      "next": "متابعة",
+      "back": "رجوع",
+      "show": "أظهر نتيجتي",
+      "q_sr": "السؤال {n} من {total}:",
+      "result_cap": "العطر الأنسب لك",
+      "view": "اكتشف العطر",
+      "again": "أعد المحاولة",
+      "scores_aria": "انسجامك مع العطور الأخرى",
+      "noscript": "يتطلب الاختبار تفعيل JavaScript في متصفحك.",
+      "questions": [
+        {
+          "question": "متى ستستخدم العطر في أغلب الأحيان؟",
+          "options": [
+            "نهاراً، للاستخدام اليومي",
+            "سهرات الليل والخروج",
+            "المناسبات الخاصة"
+          ]
+        },
+        {
+          "question": "أيّ انطباع تريد أن يتركه عطرك؟",
+          "options": [
+            "منعش ونظيف",
+            "مثير وجريء",
+            "غامض وروحاني",
+            "قوي وآسر الحضور",
+            "عصري ومبتكر"
+          ]
+        },
+        {
+          "question": "كيف تريد كثافة عطرك؟",
+          "options": [
+            "خفيفة",
+            "متوازنة",
+            "قوية"
+          ]
+        },
+        {
+          "question": "أيّ عائلة عطرية تجذبك؟",
+          "options": [
+            "حلوة",
+            "منعشة – نظيفة",
+            "خشبية – توابلية",
+            "زهرية",
+            "عصرية – حلاوة خفيفة"
+          ]
+        },
+        {
+          "question": "أيّها يصف أسلوبك أكثر؟",
+          "options": [
+            "Streetwear / مريح لكن لافت",
+            "كلاسيكي وأنيق",
+            "بوهيمي / روح حرّة",
+            "Minimal & clean"
+          ]
+        },
+        {
+          "question": "أيّ شخصية أنت في الأوساط الاجتماعية؟",
+          "options": [
+            "مرِح ومفعم بالطاقة",
+            "هادئ لكن لافت",
+            "عميق وذو معنى",
+            "دافئ وودود"
+          ]
+        },
+        {
+          "question": "أيّ إطراء تتمنى سماعه أكثر؟",
+          "options": [
+            "“رائحتك نظيفة جداً.”",
+            "“رائحتك مثيرة للغاية.”",
+            "“عطرك مختلف جداً، يشبهك تماماً.”",
+            "“رائحة أنيقة جداً.”"
+          ]
+        },
+        {
+          "question": "أيّ أجواء جمالية تعبّر عنك؟",
+          "options": [
+            "Soft girl/boy",
+            "Night luxe",
+            "Scandi minimal",
+            "Goddess / mystical",
+            "Y2K modern"
+          ]
+        },
+        {
+          "question": "ما طاقتك اليومية؟",
+          "options": [
+            "Chill",
+            "Electric",
+            "Confident",
+            "Sweet & soft",
+            "Mysterious"
+          ]
+        },
+        {
+          "question": "كيف ينبغي أن يكون العطر الذي يحمل توقيعك؟",
+          "options": [
+            "عصري لكنه مألوف",
+            "فريد تماماً",
+            "نظيف ويومي",
+            "ثقيل ومؤثر",
+            "حلاوة خفيفة وطاقة"
+          ]
+        },
+        {
+          "question": "شعارك في الحياة؟",
+          "options": [
+            "Less is more",
+            "If not now, when?",
+            "Main character energy",
+            "Go with the flow",
+            "Nothing is random"
+          ]
+        },
+        {
+          "question": "ما طاقتك هذا العام؟",
+          "options": [
+            "Glow up ✨",
+            "حان وقت أن أكون نفسي",
+            "Quiet luxury",
+            "مغامرة وعفوية",
+            "رفع الطاقة"
+          ]
+        }
+      ]
+    }
+  },
+  "ja": {
+    "ui": {
+      "skip": "本文へスキップ",
+      "home_aria": "Hazar Canal ホーム",
+      "nav_aria": "メインメニュー",
+      "menu": "メニュー",
+      "language": "言語",
+      "sound": "サウンド",
+      "new_tab": "（新しいタブで開きます）",
+      "unisex": "ユニセックス",
+      "kind_unisex": "{kind}、ユニセックス",
+      "view": "詳しく見る",
+      "explore_scent": "香りを知る",
+      "prev": "前へ",
+      "next": "次へ",
+      "other_perfumes": "その他の香水"
+    },
+    "nav": {
+      "collection": "コレクション",
+      "quiz": "パーソナリティ診断",
+      "tester": "トライアルセット",
+      "atelier": "アトリエ",
+      "discover": "ディスカバー",
+      "contact": "お問い合わせ"
+    },
+    "buy": {
+      "iyzico": "iyzico で購入",
+      "shopier": "Shopier で購入",
+      "buy": "購入する",
+      "etsy": "Etsy で購入"
+    },
+    "home": {
+      "title": "Hazar Canal Parfum",
+      "desc": "Hazar Canal。手仕事のボトルと、ニッチクオリティの香り。Atlas、Devil、Barbaros、Şahmaran、Arora。",
+      "collection": "コレクション",
+      "films": "フィルム",
+      "sketch_cap": "スケッチブックより",
+      "sketch_alt": "ボトルとキャップのデザインを鉛筆で描いたスケッチが並ぶノート"
+    },
+    "craft": {
+      "design_title": "手仕事のデザイン",
+      "design_text": "Hazar Canal のボトルと槍のキャップは、独自のデザイン工程を経て、ひとつずつ手作業で成形し、彩色しています。わずかな違いが、それぞれを唯一のものにします。",
+      "oils_title": "天然オイル",
+      "oils_text": "フォーミュラには、上質な天然オイルと厳選した香料原料を使用しています。"
+    },
+    "claims": {
+      "c1": "ニッチクオリティの香料",
+      "c2": "長く続く香り",
+      "c3": "Ultraniche design",
+      "c4": "Handmade design",
+      "c5": "Cruelty free",
+      "c6": "Vegan"
+    },
+    "invite": {
+      "title": "あなたに合う香りは?",
+      "text": "パーソナリティ診断に答えて、あなたにふさわしい香水を見つけましょう。"
+    },
+    "tester": {
+      "title": "トライアルセット",
+      "text": "あなたのシグネチャーとなる香りを見つけるためのトライアルセットです。コレクションのすべての個性をお試しください。",
+      "contents": "Devil 5ml、Şahmaran 5ml、Barbaros 5ml、Arora 5ml、Atlas 5ml",
+      "alt": "並んだ5本の Hazar Canal のボトル。Devil、Şahmaran、Atlas、Barbaros、Arora"
+    },
+    "outro": {
+      "tag": "香水の世界へ、一歩を。",
+      "follow": "フォローする"
+    },
+    "foot": {
+      "base": "ニッチクオリティの香料、手仕事のデザイン"
+    },
+    "fact": {
+      "kind": "タイプ",
+      "gender": "ジェンダー",
+      "character": "香りの性格",
+      "other": "もうひとつの解釈"
+    },
+    "notes": {
+      "title": "ノート",
+      "top": "トップノート",
+      "heart": "ハートノート",
+      "base": "ベースノート",
+      "desc_label": "ノート"
+    },
+    "misc": {
+      "ticks": "長く続く香り、ニッチクオリティの香料、安全なお支払い。"
+    },
+    "love": {
+      "title": "こんなあなたに"
+    },
+    "aria": {
+      "story": "ストーリー",
+      "gallery": "ギャラリー"
+    },
+    "alt": {
+      "bottle": "{name} のボトル",
+      "sketches": "デザインスケッチ",
+      "world": "{name} のビジュアルワールド",
+      "film": "{name} のフィルム"
+    },
+    "quiz": {
+      "page_title": "香水パーソナリティ診断",
+      "desc": "12問のパーソナリティ診断に答えて、あなたにぴったりの Hazar Canal の香水を見つけましょう。",
+      "count": "12問",
+      "title": "Hazar Canal 香水パーソナリティ診断",
+      "intro": "直感のままに答えてね… あなたにぴったりの香りを見つけよう。",
+      "start": "診断をはじめる",
+      "next": "次へ",
+      "back": "戻る",
+      "show": "結果を見る",
+      "q_sr": "質問 {n} / {total}:",
+      "result_cap": "あなたにぴったりの香水",
+      "view": "この香水を見る",
+      "again": "もう一度",
+      "scores_aria": "ほかの香りとの相性",
+      "noscript": "診断を受けるには、ブラウザの JavaScript を有効にしてください。",
+      "questions": [
+        {
+          "question": "香水をいちばん使うのはいつ?",
+          "options": [
+            "昼間、ふだん使い",
+            "夜のおでかけ / バー / クラブ",
+            "特別な日"
+          ]
+        },
+        {
+          "question": "香りでどんな雰囲気をまといたい?",
+          "options": [
+            "爽やか & クリーン",
+            "セクシー & 大胆",
+            "ミステリアス & 神秘的",
+            "力強い & カリスマ的",
+            "モダン & クリエイティブ"
+          ]
+        },
+        {
+          "question": "香りの強さはどのくらいがいい?",
+          "options": [
+            "軽め",
+            "バランスよく",
+            "強め"
+          ]
+        },
+        {
+          "question": "どの香りの系統に惹かれる?",
+          "options": [
+            "スイート",
+            "フレッシュ・クリーン",
+            "ウッディ・スパイシー",
+            "フローラル",
+            "モダン・ほんのり甘め"
+          ]
+        },
+        {
+          "question": "あなたのスタイルにいちばん近いのは?",
+          "options": [
+            "ストリート / ラフだけどかっこいい",
+            "クラシック & シック",
+            "ボヘミアン / 自由な魂",
+            "Minimal & clean"
+          ]
+        },
+        {
+          "question": "人の集まる場では、どんなキャラ?",
+          "options": [
+            "楽しくてエネルギッシュ",
+            "物静かだけど目を惹く",
+            "深くて思慮深い",
+            "温かくて親しみやすい"
+          ]
+        },
+        {
+          "question": "いちばん言われたい褒め言葉は?",
+          "options": [
+            "「すごく清潔感のある香りだね。」",
+            "「めちゃくちゃセクシーな香り。」",
+            "「ほかにない香り、まさにあなたらしい。」",
+            "「すごく上品な香り。」"
+          ]
+        },
+        {
+          "question": "あなたを表す美的 vibe は?",
+          "options": [
+            "Soft girl/boy",
+            "Night luxe",
+            "Scandi minimal",
+            "Goddess / mystical",
+            "Y2K modern"
+          ]
+        },
+        {
+          "question": "ふだんのエネルギーはどれ?",
+          "options": [
+            "Chill",
+            "Electric",
+            "Confident",
+            "Sweet & soft",
+            "Mysterious"
+          ]
+        },
+        {
+          "question": "あなたの signature scent はどうあるべき?",
+          "options": [
+            "モダンだけど親しみがある",
+            "完全にオリジナル",
+            "クリーン & デイリー",
+            "重厚 & 印象的",
+            "ほんのり甘くてエネルギッシュ"
+          ]
+        },
+        {
+          "question": "人生のモットーは?",
+          "options": [
+            "Less is more",
+            "If not now, when?",
+            "Main character energy",
+            "Go with the flow",
+            "Nothing is random"
+          ]
+        },
+        {
+          "question": "今年のあなたのエネルギーは?",
+          "options": [
+            "Glow up ✨",
+            "自分らしくなるとき",
+            "Quiet luxury",
+            "冒険 & 気まま",
+            "エネルギーを上げる"
+          ]
+        }
+      ]
+    }
+  }
+}

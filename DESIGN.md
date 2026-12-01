@@ -132,9 +132,13 @@ Behaviour in `app.js` is attribute-driven (`data-set-store`, `data-store`,
 
 - Eight languages: Turkish at the root, `en/ it/ fr/ es/ de/ ar/ ja/` as folders. Every page
   exists in every language; the language menu links to the same page in the other language.
-- **No text in `build.py` or in markup.** Every visible string is a key in `i18n/tr.json`
-  (the source, taken from hazarcanal.com) and is read with `t("key")`. A new string means a
-  new key in all eight files; `python check_i18n.py` must pass before building.
+- **No text in `build.py` or in markup.** Content lives in `content/`: `site.json` (interface
+  strings, read with `t("group.key")`), `perfumes/<slug>.json` (one file per perfume) and
+  `settings.json`. Each file holds all eight languages; an empty value falls back to Turkish.
+- **The owner edits content at `/admin`** (Sveltia CMS). `build.py` generates the editor's
+  config from the content, so a new field must be added in `admin()` as well as in the
+  template. Generated HTML is not committed; the GitHub workflow builds it on every push.
+  The owner's guide is `KULLANIM.md`.
 - Never translated: Hazar Canal, the perfume names, Extrait de Parfum, Eau de Parfum.
 - **Language decides the shop.** Turkish pages show iyzico and Shopier; every other language
   shows Etsy, or Shopier where a perfume has no Etsy listing. There is no separate TR / INT
