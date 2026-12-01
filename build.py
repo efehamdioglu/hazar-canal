@@ -779,7 +779,8 @@ def admin():
     ]
 
     cfg = {
-        "backend": {"name": "github", "repo": REPO, "branch": "main",
+        # "GitHub ile giriş" düğmesi bir yardımcı servis ister; kurulana kadar yalnızca anahtarla giriş açık.
+        "backend": {"name": "github", "repo": REPO, "branch": "main", "auth_methods": ["token"],
                     "commit_messages": {"create": "İçerik: {{collection}} “{{slug}}” eklendi",
                                         "update": "İçerik: {{collection}} “{{slug}}” güncellendi",
                                         "delete": "İçerik: {{collection}} “{{slug}}” silindi",
